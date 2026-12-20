@@ -13,5 +13,10 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/Vikas070/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [1089-duplicate-zeros](https://github.com/Vikas070/LeetCode/tree/master/1089-duplicate-zeros) |
+## String
+|  |
+| ------- |
+| [0151-reverse-words-in-a-string](https://github.com/Vikas070/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 <!---LeetCode Topics End-->
